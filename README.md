@@ -1,16 +1,26 @@
-# React + Vite
+# Chroma
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Extract beautiful color palettes from any image.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🎨 Extract 3–8 dominant colors
+- 🖼 Download palette as PNG
+- 📋 Copy HEX & RGB values
+- 🌈 Gradient generator
+- 📦 Export CSS, JSON & TXT
+- 🔒 100% local processing
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Color Thief
 
-## Expanding the Oxlint configuration
+## DEMO:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+<img width="1734" height="1034" alt="image" src="https://github.com/user-attachments/assets/833f14fb-1841-441c-aa51-50cbaab7e7ce" />
+<img width="1900" height="1034" alt="image" src="https://github.com/user-attachments/assets/2788ce3b-9713-4920-9e03-8873a9c546c0" />
+<img width="1914" height="1034" alt="image" src="https://github.com/user-attachments/assets/18e204c3-7a9d-4a70-bba5-982d4cf205b2" />
+<img width="2096" height="1034" alt="image" src="https://github.com/user-attachments/assets/0f4ba29d-0031-4788-8ea6-27ccf9229c3a" />
+<img width="2002" height="1034" alt="image" src="https://github.com/user-attachments/assets/cee0a70d-0f33-4876-99bf-3e5b99e2e77f" />
