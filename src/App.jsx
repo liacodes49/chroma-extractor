@@ -3,6 +3,7 @@ import { getPaletteSync } from 'colorthief';
 
 import ImageUploader from './components/ImageUploader';
 import PaletteResults from './components/PaletteResults';
+import Footer from './components/Footer';
 
 import './App.css';
 
@@ -120,45 +121,46 @@ function App() {
   };
 
   return (
-    <main className="app-shell">
-      <section className="hero">
-        <p className="eyebrow">CHROMA EXTRACTOR</p>
+    <div className="app-layout">
+      <main className="app-shell">
+        <section className="hero">
+          <p className="eyebrow">CHROMA EXTRACTOR</p>
 
-        <h1>Turn any image into a usable color palette.</h1>
+          <h1>Turn any image into a usable color palette.</h1>
 
-        <p className="hero-description">
-          Extract dominant colors, copy their values, generate gradients and
-          export your palette for design or development.
-        </p>
+          <p className="hero-description">
+            Extract dominant colors, copy their values, generate gradients and
+            export your palette for design or development.
+          </p>
 
-        <div className="privacy-note">
-          <span className="privacy-dot" />
-          Images are processed locally and never leave your browser.
-        </div>
-      </section>
+          <div className="privacy-note">
+            <span className="privacy-dot" />
+            Images are processed locally and never leave your browser.
+          </div>
+        </section>
 
-      <section className="workspace">
-        <ImageUploader
-          imageUrl={imageUrl}
-          imageName={imageName}
-          colorCount={colorCount}
-          isExtracting={isExtracting}
-          onImageSelect={handleImageSelect}
-          onColorCountChange={handleColorCountChange}
-          onExtract={extractPalette}
-          onReset={resetApp}
-        />
-
-        {error && <p className="error-message">{error}</p>}
-
-        {palette.length > 0 && (
-          <PaletteResults
-            palette={palette}
+        <section className="workspace">
+          <ImageUploader
+            imageUrl={imageUrl}
             imageName={imageName}
+            colorCount={colorCount}
+            isExtracting={isExtracting}
+            onImageSelect={handleImageSelect}
+            onColorCountChange={handleColorCountChange}
+            onExtract={extractPalette}
+            onReset={resetApp}
           />
-        )}
-      </section>
-    </main>
+
+          {error && <p className="error-message">{error}</p>}
+
+          {palette.length > 0 && (
+            <PaletteResults palette={palette} imageName={imageName} />
+          )}
+        </section>
+      </main>
+
+      <Footer />
+    </div>
   );
 }
 
