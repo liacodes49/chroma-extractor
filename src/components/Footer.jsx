@@ -2,14 +2,7 @@ function Footer() {
     return (
         <footer className="site-footer">
             <p>
-                © {new Date().getFullYear()} Chroma • Built by{' '}
-                <a
-                    href="https://github.com/liacodes49"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    Alia
-                </a>
+                © {new Date().getFullYear()} Chroma • Built by Alia
             </p>
         </footer>
     );
